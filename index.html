@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MediShop – Order medicines online</title>
+<meta name="description" content="Order genuine medicines and health devices online. Upload a prescription when needed.">
+<link rel="icon" href="images/logo.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap">
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="index.html"><img src="images/logo.svg" alt="">MediShop</a>
+<nav><a href="#shop">Shop</a><a href="#how">How it works</a><a href="#safety">Safety</a><a href="#faq">FAQ</a>
+<button class="btn cart" id="openCart">Cart (<span id="count">0</span>)</button></nav></div></header>
+<main>
+<div class="wrap hero"><div><h1>Medicines at your door, checked by a pharmacist.</h1>
+<p>Search from everyday remedies to prescription medicines. Prescription items are only dispatched after a licensed pharmacist verifies your prescription.</p>
+<div class="search"><input id="search" type="search" placeholder="Search medicines, e.g. paracetamol" aria-label="Search medicines"></div>
+<a class="btn" href="#shop">Browse medicines</a></div>
+<img src="images/hero.jpg" alt="Pharmacist handing over a medicine pack" onerror="this.onerror=null;this.src='images/hero.svg'"></div>
+<section id="shop"><div class="wrap"><h2>Shop medicines</h2><div class="chips" id="chips"></div><div class="grid" id="products"></div></div></section>
+<section id="how" class="band"><div class="wrap"><h2>How ordering works</h2><ol class="steps">
+<li><b>Find your medicine</b>Search by name or browse a category.</li>
+<li><b>Add a prescription if needed</b>Upload a clear photo from your doctor.</li>
+<li><b>Pharmacist review</b>A licensed pharmacist checks every prescription order.</li>
+<li><b>Delivery</b>Sealed, labelled packs arrive at your address.</li></ol></div></section>
+<section id="safety"><div class="wrap"><h2>Buy safely online</h2><div class="notice"><p><b>Check before you pay.</b> Buy only from pharmacies that ask for a prescription, show a valid drug licence number and have a physical address. Check the expiry date and sealed packaging on delivery. Never share OTPs or card PINs. Do not self-medicate with antibiotics.</p></div></div></section>
+<section id="faq" class="band"><div class="wrap"><h2>Questions</h2>
+<details><summary>Do I need a prescription?</summary><p>Yes for prescription-only medicines such as antibiotics. Everyday items like pain relief or rehydration salts do not need one.</p></details>
+<details><summary>How long does delivery take?</summary><p>This is a demo site, so no real orders are placed. A live store would show delivery times by pin code.</p></details>
+<details><summary>Can I return medicines?</summary><p>Opened medicines generally cannot be returned. Damaged or wrong items can be replaced when reported on delivery.</p></details></div></section>
+</main>
+<footer><div class="wrap">© 2026 MediShop demo. Information here is general and not medical advice. Ask a doctor or pharmacist before taking any medicine. <a href="error.html">Error page preview</a></div></footer>
+<aside class="drawer" id="drawer" aria-label="Shopping cart"><h2>Your cart</h2><ul id="items"></ul>
+<p class="notice" id="rxnote" hidden>Your cart has prescription medicines. You will need to upload a valid prescription.</p>
+<p><b>Total: <span id="total">₹0</span></b></p><button class="btn" id="checkout">Checkout</button><br><button class="btn alt" id="closeCart">Keep shopping</button></aside>
+<div id="toast" role="status"></div>
+<script src="js/script.js"></script></body></html>
